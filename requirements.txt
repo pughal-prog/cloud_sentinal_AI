@@ -1,0 +1,9 @@
+boto3
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+networkx
+flask
+python-dotenv

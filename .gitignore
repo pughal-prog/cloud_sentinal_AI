@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pkl
+*.csv
+*.pyc
+*.png
+.DS_Store
